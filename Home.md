@@ -3,13 +3,13 @@ Welcome to the simple-cache wiki!
 ## List of configuration options
 * authKey => array('exampleKey')<br />
 required, array of strings
-* protocol => 'tcp'
+* protocol => 'tcp'<br />
 optional, string 
-* host => 'localhost'
+* host => 'localhost'<br />
 optional, string 
-* port => 9999
+* port => 9999<br />
 optional, integer
-* maxReadingDelay => 3
+* maxReadingDelay => 3<br />
 optional, integer
 
 
