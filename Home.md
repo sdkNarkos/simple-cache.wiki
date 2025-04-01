@@ -1,7 +1,7 @@
 Welcome to the simple-cache wiki!
 
 ## List of configuration options
-* authKey => 'exampleKey'
+* authKey => array('exampleKey')<br />
 required, array of strings
 * protocol => 'tcp'
 optional, string 
