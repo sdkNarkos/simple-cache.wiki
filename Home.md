@@ -1,5 +1,18 @@
 Welcome to the simple-cache wiki!
 
+## List of configuration options
+* authKey => 'exampleKey'
+required, array of strings
+* protocol => 'tcp'
+optional, string 
+* host => 'localhost'
+optional, string 
+* port => 9999
+optional, integer
+* maxReadingDelay => 3
+optional, integer
+
+
 ## Cache client methods
 * get(string $key): returns the value of the associated key
 * getAllKeys(): returns an array with all the keys (only key-value types, not key-list)
