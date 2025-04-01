@@ -7,6 +7,9 @@ There are examples of client and server in the examples folder.<br />
 The project is a WORK IN PROGRESS<br />
 Currently it can store key-value pairs, key-list will be added...<br />
 
+Do not use it in production environnement.<br />
+This software is provided "as is" and without warranty of any kind.<br />
+
 ## List of configuration options
 * authKey => array('exampleKey')<br />
 required, array of strings
