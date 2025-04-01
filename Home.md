@@ -34,5 +34,6 @@ returns the value of the associated key and removes key-value from the cache
 returns true/false if a key exists (only key-value types, not key-list)
 * remove(string $key)<br />
 removes the key-value from the cache
-* set(string $key, string $val, int $lifetime = 0): sets a new key-value in the cache, a lifetime can be provided (in seconds)
+* set(string $key, string $val, int $lifetime = 0)<br />
+sets a new key-value in the cache, a lifetime can be provided (in seconds)
 
