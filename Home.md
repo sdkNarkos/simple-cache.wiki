@@ -1,4 +1,8 @@
-Welcome to the simple-cache wiki!
+Welcome to the simple-cache wiki!<br />
+
+Simple-cache is a simple cache system developed in PHP.<br />
+
+There are examples of client and server in the examples folder.<br />
 
 ## List of configuration options
 * authKey => array('exampleKey')<br />
