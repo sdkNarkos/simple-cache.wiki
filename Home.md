@@ -4,6 +4,9 @@ Simple-cache is a simple cache system developed in PHP.<br />
 
 There are examples of client and server in the examples folder.<br />
 
+The project is a WORK IN PROGRESS<br />
+Currently it can store key-value pairs, key-list will be added...<br />
+
 ## List of configuration options
 * authKey => array('exampleKey')<br />
 required, array of strings
